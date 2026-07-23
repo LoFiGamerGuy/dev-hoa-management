@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/event-schema" },
+    { "path": "packages/domain-core" },
+    { "path": "packages/data-access" },
+    { "path": "packages/projections" },
+    { "path": "packages/read-api" },
+    { "path": "packages/ingest" },
+    { "path": "packages/orchestrator" },
+    { "path": "apps/api" },
+    { "path": "apps/web" },
+    { "path": "apps/marketing" }
+  ]
+}

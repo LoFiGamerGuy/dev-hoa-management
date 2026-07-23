@@ -45,3 +45,6 @@ voiceprints/
 .vscode/
 *.log
 *.local
+
+# Python build metadata
+*.egg-info/

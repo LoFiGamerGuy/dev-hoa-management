@@ -1,6 +1,6 @@
 # TASK-M0-001 — Restorable baseline
 
-**Status:** DRAFT
+**Status:** COMPLETE (pending human merge — see `TASK-M0-001-completion.md`)
 **Branch:** task/TASK-M0-001
 **Authority sources:** D5, D6, D7, D9, D14; `Docs/PROJECT_OPERATING_MODEL.md` §12; `Docs/IMPLEMENTATION_BACKLOG.md` (M0); `Docs/AGENT_OPERATIONS.md`
 **Baseline provenance:** the M0 documentation commit (this doc set), to be tagged `baseline-m0-docs`.

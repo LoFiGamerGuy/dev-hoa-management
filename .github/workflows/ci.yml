@@ -1,0 +1,40 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  guard:
+    name: Sensitive-data guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan for secrets / PII / raw audio
+        run: bash scripts/check-sensitive.sh
+
+  typescript:
+    name: TypeScript (lint · typecheck · test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: "npm" }
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test
+
+  python:
+    name: Python agents (ruff · mypy · pytest)
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: services/agents } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install ruff mypy pytest
+      - run: ruff check .
+      - run: mypy
+      - run: pytest -q
