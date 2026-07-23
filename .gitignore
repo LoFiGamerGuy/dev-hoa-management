@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Build / derived output
+dist/
+build/
+*.tsbuildinfo
+coverage/
+.next/
+out/
+
+# Secrets & config — NEVER COMMIT
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.secrets/
+
+# Sensitive domain data — NEVER COMMIT (see SECURITY_AND_PRIVACY.md, CONTRIBUTING.md)
+# real tenant data, PII, financial records, governing docs with identifying content
+data/real/
+tenants/
+*.bankexport
+# audio recordings & voiceprint templates
+*.wav
+*.mp3
+*.m4a
+audio/
+voiceprints/
+
+# Local / editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.local
