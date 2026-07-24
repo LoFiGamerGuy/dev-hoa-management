@@ -75,3 +75,16 @@ Any in-place modification of a line below is a review blocker. Format: `D<n> —
 - **D16 — 2026-07-23 — Colorado / CCIOA is the reference jurisdiction.** Legal grounding targets
   CCIOA + Colorado state/local law + per-association governing docs; other jurisdictions are out of
   scope until added by ADR. (Derived from the concept notes' "CCIOA" reference; `DOMAIN_SPEC.md`.)
+
+- **D17 — 2026-07-23 — Platform-enforced merge discipline.** Adopt a repo PR template
+  (`.github/PULL_REQUEST_TEMPLATE.md`), `CODEOWNERS`, and GitHub branch protection on `main`
+  (`Docs/BRANCH_PROTECTION.md`) so "human owns merge / no autonomous merge / gates-green-before-merge
+  / reviewer≠writer" are enforced by the platform, not only by convention. (Operating model §6, §8;
+  human direction this session.)
+
+- **D18 — 2026-07-23 — M1 delivered across two packets.** The M1 milestone in
+  `IMPLEMENTATION_BACKLOG.md` is delivered as `TASK-M1-001` (auditable core: event store, migration
+  0001 + RLS, `ledger_entries` projection, invariant suite, one anonymized ingest fixture) and
+  `TASK-M1-002` (thin read-only Virtual-Manager read-seam proof, depends on M1-001). This split keeps
+  each packet reviewable and is recorded here so the backlog and packets do not silently diverge.
+  (Scoping decision this session; `Tasks/TASK-M1-001.md`.)

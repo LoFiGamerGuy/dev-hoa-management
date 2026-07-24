@@ -21,10 +21,14 @@ cited as authority.
 | `Docs/AGENT_OPERATIONS.md` | Canonical | Roles, phases, task lifecycle for this project |
 | `Docs/DOCUMENT_MANIFEST.md` | Canonical | This file |
 | `CONTRIBUTING.md` | Canonical | Contribution + fixture-anonymization policy |
+| `Docs/BRANCH_PROTECTION.md` | Supplemental | GitHub branch-protection setup that enforces the operating model |
+| `.github/PULL_REQUEST_TEMPLATE.md` | Supplemental | Per-PR checklist operationalizing §13 + reviewer doctrine |
+| `.github/CODEOWNERS` | Supplemental | Routes required review on authority-bearing + high-risk paths |
 | `ADRs/ADR-0001-cloud-multitenant-posture.md` | Canonical (ADR) | Cloud multi-tenant vs local-first |
 | `ADRs/ADR-0002-ts-core-python-agents.md` | Canonical (ADR) | TS core + Python agent layer |
 | `ADRs/ADR-0003-review-topology.md` | Canonical (ADR) | Same-family + cross-family review topology |
 | `Tasks/TASK-M0-001.md` | Canonical (task packet) | First packet: restorable baseline |
+| `Tasks/TASK-M1-001.md` | Canonical (task packet) | M1 auditable core: event store, projection, invariants |
 | `Docs/ops/*` | Supplemental (living) | Capability matrix, failure log, recipes, recovery, benchmarks (created when the risky dependency is first used) |
 
 **Retired filenames (do not recreate):** none yet.

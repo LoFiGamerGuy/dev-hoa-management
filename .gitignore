@@ -45,3 +45,6 @@ voiceprints/
 .vscode/
 *.log
 *.local
+
+# git bundles (delivery artifacts, never tracked)
+*.bundle

@@ -1,0 +1,25 @@
+# CODEOWNERS — HOA Management Platform
+# Requires the human owner's review on protected paths when "Require review from Code Owners"
+# is enabled in branch protection (see Docs/BRANCH_PROTECTION.md).
+#
+# Replace @LoFiGamerGuy if the GitHub handle differs. Add reviewer handles as the team grows.
+
+# Default: everything is owned by the human owner (final merge authority).
+*                           @LoFiGamerGuy
+
+# Authority-bearing documents — never change without the owner's review.
+/DECISION_LOG.md            @LoFiGamerGuy
+/README.md                  @LoFiGamerGuy
+/CLAUDE.md                  @LoFiGamerGuy
+/AGENTS.md                  @LoFiGamerGuy
+/Docs/COMPLIANCE_BOUNDARIES.md   @LoFiGamerGuy
+/Docs/SECURITY_AND_PRIVACY.md    @LoFiGamerGuy
+/Docs/PROJECT_OPERATING_MODEL.md @LoFiGamerGuy
+
+# High-risk code surfaces (money, schema, isolation) — owner review + cross-family review required.
+/packages/event-schema/     @LoFiGamerGuy
+/packages/data-access/      @LoFiGamerGuy
+/packages/projections/      @LoFiGamerGuy
+
+# CI and repo governance.
+/.github/                   @LoFiGamerGuy
