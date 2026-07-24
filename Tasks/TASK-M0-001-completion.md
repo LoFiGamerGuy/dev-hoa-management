@@ -41,7 +41,7 @@ Final consolidated run (2026-07-23T23:35:20Z, build sandbox):
 [PY] mypy: Success: no issues found in 2 source files
 [PY] pytest: 1 passed
 ```
-**Seeded-defect proof (AC-3 / D6):** injected `AKIAIOSFODNN7EXAMPLE` + a fake SSN `123-45-6789`
+**Seeded-defect proof (AC-3 / D6):** injected `AKIA-EXAMPLE-redacted` + a fake SSN `123-45-XXXX`
 into a tracked file; guard exited non-zero and reported `BLOCKED [aws-access-key-id]` and
 `BLOCKED [ssn]` (proven able to go RED); removed the file, guard returned to PASS (GREEN). A fake
 `*.wav` was additionally refused by `.gitignore` before it could be staged.
